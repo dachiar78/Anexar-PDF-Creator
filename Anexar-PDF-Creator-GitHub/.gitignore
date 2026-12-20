@@ -1,0 +1,16 @@
+# Compilacion .NET y Visual Studio
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# Artefactos de publicacion e instaladores (subir .exe solo en GitHub Releases)
+publish/
+dist/
+*.exe
+
+# Temporales y logs locales
+*.log
+*.tmp
+*.bak
